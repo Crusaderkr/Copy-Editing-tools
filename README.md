@@ -39,7 +39,7 @@ A custom **"My Tools"** ribbon tab for Microsoft Word that automates repetitive 
 
 ## Installation (recommended)
 
-1. Download the latest `ToolsRibbon-Installer.zip` from the [Releases](../../releases) page.
+1. Download the latest `ToolsRibbon-Installer.zip` from the [Releases]([../../releases](https://github.com/Crusaderkr/Copy-Editing-tools/releases/tag/InstallerCopyEditingTools)) page.
 2. Right-click the zip, choose **Properties**, tick **Unblock** if shown, then click OK.
 3. Right-click the zip and choose **Extract All**.
 4. Close **all** Word windows.
@@ -47,7 +47,8 @@ A custom **"My Tools"** ribbon tab for Microsoft Word that automates repetitive 
 6. Open Word. The **My Tools** tab appears on the ribbon.
 
 <!-- SCREENSHOT: installer window -->
-![Installer](docs/screenshots/installer.png)
+![Installer](<img width="1446" height="741" alt="image" src="https://github.com/user-attachments/assets/658f8d58-9d09-4c42-a204-08e771f7fed4" />
+)
 
 To update, run `INSTALL.bat` from the new version. The previous copy is kept as `toolsRibbon.dotm.bak`.
 To remove, double-click `UNINSTALL.bat`.
@@ -126,5 +127,9 @@ ToolsRibbon/
 <!-- Check the licences of the above before redistributing their files in this repository. -->
 
 ## Licence
+
+This project is released under the [MIT Licence](LICENSE).
+
+The MIT licence covers the code in this repository only. Third-party components keep their own licences: see **Credits and licences** above.
 
 <!-- Add your licence, e.g. MIT -->
